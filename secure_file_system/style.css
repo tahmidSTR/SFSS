@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* ---------- NAVBAR ---------- */
+
+nav{
+    background:#2c3e50;
+    padding:15px 40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:25px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#3498db;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+
+.container{
+
+    width:450px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+
+    text-align:center;
+
+}
+
+h1{
+
+    color:#2c3e50;
+
+    margin-bottom:20px;
+
+}
+
+p{
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+}
+
+/* ---------- BUTTONS ---------- */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:12px 30px;
+
+    text-decoration:none;
+
+    background:#3498db;
+
+    color:white;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#2980b9;
+
+}
+
+/* ---------- FOOTER ---------- */
+
+footer{
+
+    text-align:center;
+
+    margin-top:80px;
+
+    padding:20px;
+
+    background:#2c3e50;
+
+    color:white;
+
+}
